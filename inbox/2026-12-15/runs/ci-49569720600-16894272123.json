@@ -1,0 +1,64 @@
+{
+  "accounting": {
+    "mode": "subscription",
+    "usage": {
+      "cache_read_tokens": 161031,
+      "cache_write_tokens": 27203,
+      "input_tokens": 10,
+      "output_tokens": 1202
+    }
+  },
+  "agent": {
+    "harness": {
+      "client": "claude-code",
+      "version": "2.1.345"
+    },
+    "model_id": "claude-sonnet-5-5",
+    "model_snapshot": "unresolved:claude-sonnet-5-5",
+    "provider": "anthropic",
+    "system_prompt_sha256": "553f02318f87b3b41235c33709c5c5a8c6661eab98531306c1aa38a05a225697"
+  },
+  "execution": {
+    "capture_level": "full",
+    "event_stream": {
+      "event_count": 20,
+      "ref": "exeris-systems/exeris-ai-execution-streams/streams/2026-12-15/exeris-tooling/49569720600-16894272123.json@92a8966cf49471c59c0475076f91618e0248b360",
+      "sha256": "be8377d8ab37b468c748caa63ff31995426f28989f60297416f6df94585f3c12"
+    },
+    "human_prompts": 0,
+    "permission_denials": 1,
+    "tool_calls": 5,
+    "tool_surface": "b6caddabf6d0378f1d186b35da063a107b2001690ab7317666a10a33218327eb",
+    "turns": 6,
+    "verdict_route": "execution-log",
+    "wall_time_ms": 11815
+  },
+  "instrument": {
+    "capture_version": "0.2.0",
+    "fence": "2026-12-15-ci-live-cc-2-1-345"
+  },
+  "oracle": {
+    "calibration": {
+      "result": "none",
+      "status": "not-run",
+      "suite": "none"
+    },
+    "id": "review-disposition",
+    "version": "rest-v1"
+  },
+  "outcome": "UNKNOWN",
+  "repository_state": {
+    "bundle_version": "2.1.0",
+    "commit": "bcc6e9d55def2497b7acba55bf8c215e60b640fe",
+    "dirty": false,
+    "repository": "exeris-systems/exeris-tooling",
+    "visibility": "public"
+  },
+  "run_id": "ci-49569720600-16894272123",
+  "started_at": "2026-12-15T14:59:44Z",
+  "workload": {
+    "domain": "docs-review-live",
+    "fingerprint": "ci:b3b107c60988d22e31105a6815e2019ca685c4cd6fcffaa44da1dc022cb01021",
+    "scope": "docs-only"
+  }
+}
