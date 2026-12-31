@@ -1,0 +1,20 @@
+{
+  "dispositions": [],
+  "instrument": {
+    "capture_version": "0.2.0",
+    "fence": "2026-12-31-ci-live-cc-2-1-345"
+  },
+  "judged_at": "2026-12-31T10:39:42Z",
+  "judgement_id": "ci-52947786294-18323420530-disposition-20261231T103942Z",
+  "oracle": {
+    "calibration": {
+      "result": "none",
+      "status": "not-run",
+      "suite": "none"
+    },
+    "id": "review-disposition",
+    "version": "rest-v1"
+  },
+  "outcome": "UNKNOWN",
+  "run_id": "ci-52947786294-18323420530"
+}
