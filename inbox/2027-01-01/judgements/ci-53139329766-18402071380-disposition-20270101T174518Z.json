@@ -1,0 +1,29 @@
+{
+  "dispositions": [
+    {
+      "disposition": "unresolved",
+      "finding_index": 0
+    },
+    {
+      "disposition": "unresolved",
+      "finding_index": 1
+    }
+  ],
+  "instrument": {
+    "capture_version": "0.2.0",
+    "fence": "2027-01-01-ci-live-cc-2-1-345"
+  },
+  "judged_at": "2027-01-01T17:45:18Z",
+  "judgement_id": "ci-53139329766-18402071380-disposition-20270101T174518Z",
+  "oracle": {
+    "calibration": {
+      "result": "none",
+      "status": "not-run",
+      "suite": "none"
+    },
+    "id": "review-disposition",
+    "version": "rest-v1"
+  },
+  "outcome": "UNKNOWN",
+  "run_id": "ci-53139329766-18402071380"
+}
